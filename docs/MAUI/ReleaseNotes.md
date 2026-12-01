@@ -10,6 +10,7 @@ Working MAUI application.
 #### Fixed
 
 #### Known issues
+* Discrepancy between **launching** and **publishing**. See issue: [MAUI debugging blocked](https://developercommunity.visualstudio.com/t/project/11168911).
 * Note how to solve **building-problems** as described in RCS.PortableShop.csproj.
 * No splash screen on Windows.
 * Some unsatisfactory theme-colours.
