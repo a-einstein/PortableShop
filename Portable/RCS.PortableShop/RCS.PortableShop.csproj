@@ -57,10 +57,12 @@
     <!--
     Note value MSIX can cause error: 
     “The project needs to be deployed before we can debug. Please enable Deploy in the Configuration Manager.”
-    This also occurs as "commandName": "MsixPackage" in lausnSettings.json.
+    Issue: https://developercommunity.visualstudio.com/t/MAUI-debugging-blocked-by-false-%E2%80%9Cproject/11168911
+    For launch from VS this setting needs to be changed to None.
+    This setting is replicated as "commandName": "MsixPackage" or "Project" in launchSettings.json.
     Also see https://learn.microsoft.com/en-gb/dotnet/maui/windows/setup
     -->
-    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsPackageType>MSIX</WindowsPackageType>
    </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-android|AnyCPU'">
