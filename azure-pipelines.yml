@@ -37,7 +37,7 @@ stages:
       steps:
       - powershell: |
           # TODO Make more flexible.
-          $apkDirectory = "$env:ANDROIDPROJECT\bin\$env:BUILDCONFIGURATION\net10.0-android"
+          $apkDirectory = "$env:ANDROIDPROJECT\bin\$env:BUILDCONFIGURATION\net11.0-android"
      
           $apkPattern="*-Signed.apk"
           $apkItems = "$apkDirectory\$apkPattern"
@@ -76,7 +76,7 @@ stages:
         displayName: 'Build MSIX by dotnet'
         inputs:
           command: publish
-          arguments:  -f:net10.0-windows10.0.26100.0 -p:PublishProfile=MSIX-win-x64
+          arguments:  -f:net11.0-windows10.0.26100.0 -p:PublishProfile=MSIX-win-x64
           publishWebProjects: false
           projects: Portable\RCS.PortableShop
    

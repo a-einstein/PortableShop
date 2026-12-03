@@ -3,5 +3,8 @@
 	<application android:allowBackup="true" android:icon="@mipmap/appicon" />
 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 	<uses-permission android:name="android.permission.INTERNET" />
-  <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36" />
+    
+    <!--Unclear relation between RCS.PortableShop.csproj and AndroidManifest.xml-->
+    <!--These settings seem to have no influence and are not visible in the editor. targetSdkVersion 37 was mentioned while building, despite not being set here.-->
+    <!--<uses-sdk android:minSdkVersion="30" android:targetSdkVersion="37" />-->
 </manifest>
