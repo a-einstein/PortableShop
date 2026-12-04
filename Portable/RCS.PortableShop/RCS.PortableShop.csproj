@@ -68,13 +68,24 @@
     This setting is replicated as "commandName": "MsixPackage" or "Project" in launchSettings.json.
     Also see https://learn.microsoft.com/en-gb/dotnet/maui/windows/setup
     -->
-    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsPackageType>MSIX</WindowsPackageType>
    </PropertyGroup>
 
+    <!--
+    Publishing
+    Note a device and configuration need to be selected before enablement.
+    
+    TODO
+    At least for Release more settings are needed, including signing.
+    The keystore was copied to the code, passwords appear here.
+    Are those preventable? A risk?
+    A signed APK was generated, but refused for installation.
+    -->
   <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net11.0-android|AnyCPU'">
     <PublishTrimmed>False</PublishTrimmed>
-    <RunAOTCompilation>False</RunAOTCompilation>
-  </PropertyGroup>
+    <PublishReadyToRun>False</PublishReadyToRun>
+    <AndroidPackageFormat>apk</AndroidPackageFormat>
+   </PropertyGroup>
 
   <ItemGroup>
     <!-- App Icon -->
@@ -108,9 +119,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Maui.Controls" Version="10.0.110" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.13" />
-    <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.13" />
+    <PackageReference Include="Microsoft.Maui.Controls" Version="11.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>

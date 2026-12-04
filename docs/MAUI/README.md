@@ -18,7 +18,6 @@ Working portable application for test and demo purpose. It simulates limited sho
 
 ### Project aspects
 * MAUI + MAUI Community Toolkit.
-* .Net 10.
 * XAML + C#.
 * MVVM.
 * Dependency injection.

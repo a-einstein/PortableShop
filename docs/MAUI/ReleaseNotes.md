@@ -6,10 +6,12 @@ Working MAUI application.
 
 #### What's new
 * Switched to YAML for building and releasing on Azure DevOps.
+* Targeted .NET 11.0.
 
 #### Fixed
 
 #### Known issues
+* **Android-installation** does not succeed with publised APK. 
 * Discrepancy between **launching** and **publishing**. See issue: [MAUI debugging blocked](https://developercommunity.visualstudio.com/t/project/11168911).
 * Note how to solve **building-problems** as described in RCS.PortableShop.csproj.
 * No splash screen on Windows.
