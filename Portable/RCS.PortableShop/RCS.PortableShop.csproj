@@ -68,7 +68,7 @@
     This setting is replicated as "commandName": "MsixPackage" or "Project" in launchSettings.json.
     Also see https://learn.microsoft.com/en-gb/dotnet/maui/windows/setup
     -->
-    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsPackageType>MSIX</WindowsPackageType>
    </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net11.0-android|AnyCPU'">
