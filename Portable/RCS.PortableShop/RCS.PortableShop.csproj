@@ -6,11 +6,11 @@
       Keep the path to the solution as short as possible.
       Possibly need to delete bin and obj-directories.
       dotnet nuget locals all \-\-clear
-      dotnet restore -p:TargetFramework=net10.0-android
-      dotnet restore -p:TargetFramework=net10.0-windows10.0.26100.0
+      dotnet restore -p:TargetFramework=net11.0-android
+      dotnet restore -p:TargetFramework=net11.0-windows10.0.26100.0
     See https://github.com/dotnet/maui/issues/31547
     -->
-    <TargetFrameworks>net10.0-android;net10.0-windows10.0.26100.0</TargetFrameworks>
+    <TargetFrameworks>net11.0-android;net11.0-windows10.0.26100.0</TargetFrameworks>
     <OutputType>Exe</OutputType>
     <RootNamespace>RCS.PortableShop</RootNamespace>
     <UseMaui>true</UseMaui>
@@ -34,10 +34,16 @@
     <ApplicationVersion>1</ApplicationVersion>
     <ApplicationId>nl.rcsworks.cyclone.maui</ApplicationId>
 
-    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">30.0</SupportedOSPlatformVersion>
-    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.19041.0</SupportedOSPlatformVersion>
-    <TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.19041.0</TargetPlatformMinVersion>
-    <GenerateAppInstallerFile>False</GenerateAppInstallerFile>
+      <!--Unclear relation between RCS.PortableShop.csproj and AndroidManifest.xml-->
+      <!--Unclear GUI. Note the settings below are by only setting the minimum, the resulting target emerges.-->
+      <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">30.0</SupportedOSPlatformVersion>
+
+      <!--Unclear GUI. Note the settings below are by only setting the minimum, the resulting target emerges.-->
+      <!--TODO Reconsider the value.-->
+      <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.19041.0</SupportedOSPlatformVersion>
+      <TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.19041.0</TargetPlatformMinVersion>
+
+      <GenerateAppInstallerFile>False</GenerateAppInstallerFile>
     <AppxPackageSigningEnabled>True</AppxPackageSigningEnabled>
     <PackageCertificateThumbprint>16F92380927E08F8D81EDB9E12040FE09D400473</PackageCertificateThumbprint>
     <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
@@ -62,10 +68,10 @@
     This setting is replicated as "commandName": "MsixPackage" or "Project" in launchSettings.json.
     Also see https://learn.microsoft.com/en-gb/dotnet/maui/windows/setup
     -->
-    <WindowsPackageType>MSIX</WindowsPackageType>
+    <WindowsPackageType>None</WindowsPackageType>
    </PropertyGroup>
 
-  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-android|AnyCPU'">
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net11.0-android|AnyCPU'">
     <PublishTrimmed>False</PublishTrimmed>
     <RunAOTCompilation>False</RunAOTCompilation>
   </PropertyGroup>
@@ -103,7 +109,6 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Maui.Controls" Version="10.0.110" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.13" />
     <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.13" />
     <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.13" />
   </ItemGroup>
