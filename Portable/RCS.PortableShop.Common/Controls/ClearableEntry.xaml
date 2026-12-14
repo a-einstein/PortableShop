@@ -23,7 +23,7 @@
             <!--Using ContentButton plus Label to create a flat style Button without border. -->
             <controls:ContentButton Grid.Column="1" Command="{Binding ClearCommand}" VerticalOptions="Center">
                 <controls:ContentButton.Content>
-                    <Label Text="{x:Static resx:Labels.Remove}" Margin="3,0" FontSize="Medium"/>
+                    <Label Text="{x:Static resx:Labels.Remove}" Margin="3,0" FontSize="{StaticResource FontSizeMedium}"/>
                 </controls:ContentButton.Content>
             </controls:ContentButton>
         </Grid>

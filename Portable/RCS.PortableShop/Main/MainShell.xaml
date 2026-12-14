@@ -45,7 +45,7 @@
                 <!--TODO Fill available width. Maybe have a bigger icon too. Check necessity of options.-->
                 <!--TODO Where's the image?-->
                 <Image Source="application.png" Opacity="0.3" Scale="4" Aspect="AspectFit"/>
-                <Label x:Name="aboutLabel" FontAttributes="Bold" FontSize="Medium" HorizontalOptions="Center"/>
+                <Label x:Name="aboutLabel" FontAttributes="Bold" FontSize="{StaticResource FontSizeMedium}" HorizontalOptions="Center"/>
             </Grid>
             <!--</StackLayout>-->
         </ContentView>
