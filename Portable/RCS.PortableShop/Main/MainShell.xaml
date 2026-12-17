@@ -38,16 +38,16 @@
 
     <Shell.FlyoutHeader>
         <ContentView Padding="10" BackgroundColor="{DynamicResource FlyoutBackgroundColour}">
-            <!--TODO Solve the warnings.-->
-            <!--TODO Make this a StackLayout (again)? What has happened?-->
-            <!--<StackLayout Orientation="Horizontal">-->
-            <Grid HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand">
-                <!--TODO Fill available width. Maybe have a bigger icon too. Check necessity of options.-->
-                <!--TODO Where's the image?-->
-                <Image Source="application.png" Opacity="0.3" Scale="4" Aspect="AspectFit"/>
+            <Grid>
+                <!--
+                Notes 
+                Use copy of appicon, sharing it in various ways gave problems.
+                Different scaling-effect for platforms.
+                Overlaying text. 
+                -->
+                <Image Source="appicon2.png" Opacity="0.3" Scale="1" Aspect="AspectFit"/>
                 <Label x:Name="aboutLabel" FontAttributes="Bold" FontSize="{StaticResource FontSizeMedium}" HorizontalOptions="Center"/>
             </Grid>
-            <!--</StackLayout>-->
         </ContentView>
     </Shell.FlyoutHeader>
 
