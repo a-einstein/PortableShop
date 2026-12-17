@@ -9,6 +9,8 @@ Working MAUI application.
 * Targeted .NET 11.0.
 
 #### Fixed
+* Restored background-image in About.
+* Improved application-icon.
 
 #### Known issues
 * **Android-installation** does not succeed with publised APK. 

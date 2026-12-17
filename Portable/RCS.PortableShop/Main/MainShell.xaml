@@ -32,20 +32,21 @@
     -->
 
     <!--
-  TODO Reconsider structure.
-  https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/shell/
-  -->
+    TODO There is some unintended area.
+    TODO Reconsider structure.
+    https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/shell/
+    -->
 
     <Shell.FlyoutHeader>
         <ContentView Padding="10" BackgroundColor="{DynamicResource FlyoutBackgroundColour}">
             <Grid>
                 <!--
                 Notes 
-                Use copy of appicon, sharing it in various ways gave problems.
+                Use larger version of appicon.
                 Different scaling-effect for platforms.
-                Overlaying text. 
+                Overlaying text.
                 -->
-                <Image Source="appicon2.png" Opacity="0.3" Scale="1" Aspect="AspectFit"/>
+                <Image Source="appiconlarge.png" Opacity="0.3" Scale="1" Aspect="AspectFit"/>
                 <Label x:Name="aboutLabel" FontAttributes="Bold" FontSize="{StaticResource FontSizeMedium}" HorizontalOptions="Center"/>
             </Grid>
         </ContentView>
