@@ -13,7 +13,7 @@ Working MAUI application.
 * Improved application-icon.
 
 #### Known issues
-* **Android-installation** does not succeed with publised APK. 
+* **Android-installation** does not succeed with published APK from Visual Studio. 
 * Discrepancy between **launching** and **publishing**. See issue: [MAUI debugging blocked](https://developercommunity.visualstudio.com/t/project/11168911).
 * Note how to solve **building-problems** as described in RCS.PortableShop.csproj.
 * No splash screen on Windows.
