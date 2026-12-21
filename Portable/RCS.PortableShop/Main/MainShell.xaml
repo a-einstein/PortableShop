@@ -32,22 +32,23 @@
     -->
 
     <!--
-  TODO Reconsider structure.
-  https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/shell/
-  -->
+    TODO There is some unintended area.
+    TODO Reconsider structure.
+    https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/shell/
+    -->
 
     <Shell.FlyoutHeader>
         <ContentView Padding="10" BackgroundColor="{DynamicResource FlyoutBackgroundColour}">
-            <!--TODO Solve the warnings.-->
-            <!--TODO Make this a StackLayout (again)? What has happened?-->
-            <!--<StackLayout Orientation="Horizontal">-->
-            <Grid HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand">
-                <!--TODO Fill available width. Maybe have a bigger icon too. Check necessity of options.-->
-                <!--TODO Where's the image?-->
-                <Image Source="application.png" Opacity="0.3" Scale="4" Aspect="AspectFit"/>
-                <Label x:Name="aboutLabel" FontAttributes="Bold" FontSize="Medium" HorizontalOptions="Center"/>
+            <Grid>
+                <!--
+                Notes 
+                Use larger version of appicon.
+                Different scaling-effect for platforms.
+                Overlaying text.
+                -->
+                <Image Source="appiconlarge.png" Opacity="0.3" Scale="1" Aspect="AspectFit"/>
+                <Label x:Name="aboutLabel" FontAttributes="Bold" FontSize="{StaticResource FontSizeMedium}" HorizontalOptions="Center"/>
             </Grid>
-            <!--</StackLayout>-->
         </ContentView>
     </Shell.FlyoutHeader>
 

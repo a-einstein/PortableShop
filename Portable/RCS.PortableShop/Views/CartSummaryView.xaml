@@ -27,12 +27,12 @@
         <Image Source="cart.png"/>
 
         <Label Text="{Binding ItemsCount}" Style="{StaticResource ValueEmphasisMediumLabelStyle}"/>
-        <Label Text="{x:Static resx:Labels.Products}" FontSize="Medium"/>
+        <Label Text="{x:Static resx:Labels.Products}" FontSize="{StaticResource FontSizeMedium}"/>
 
         <Label Text="{Binding ProductItemsCount}" Style="{StaticResource ValueEmphasisMediumLabelStyle}"/>
-        <Label Text="{x:Static resx:Labels.Items}" FontSize="Medium"/>
+        <Label Text="{x:Static resx:Labels.Items}" FontSize="{StaticResource FontSizeMedium}"/>
 
         <Label Text="{Binding TotalValue, StringFormat='{}{0:C2}'}" Style="{StaticResource ValueEmphasisMediumLabelStyle}"/>
-        <Label Text="{x:Static resx:Labels.TotalValue}" FontSize="Medium"/>
+        <Label Text="{x:Static resx:Labels.TotalValue}" FontSize="{StaticResource FontSizeMedium}"/>
     </StackLayout>
 </baseClasses:View>

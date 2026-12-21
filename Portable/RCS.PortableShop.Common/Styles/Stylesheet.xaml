@@ -16,6 +16,17 @@
     <Thickness x:Key="ControlRightMargin">0,0,5,0</Thickness>
     <Thickness x:Key="InfoLeftMargin">10,0,0,0</Thickness>
 
+    <!--
+    Note NamedSize is obsolete, resulting in indirect warnings about Device.
+    These sizes are a bit small, because of the screen-width on Android.
+    Also ContentButton didn't stretch enough in ProductsView.
+    More about the issue and sizes:
+    https://github.com/dotnet/maui/issues/33466
+    -->
+    <x:Double x:Key="FontSizeSmall">14</x:Double>
+    <x:Double x:Key="FontSizeMedium">18</x:Double>
+    <x:Double x:Key="FontSizeLarge">22</x:Double>
+
     <LayoutOptions x:Key="LineVerticalOptions">Center</LayoutOptions>
 
     <!--#endregion-->
@@ -54,7 +65,7 @@
     <!--Base needed to inherit.-->
     <Style x:Key="LabelStyle" TargetType="Label">
         <Setter Property="VerticalOptions" Value="{StaticResource LineVerticalOptions}"/>
-        <Setter Property="FontSize" Value="Small"/>
+        <Setter Property="FontSize" Value="{StaticResource FontSizeSmall}"/>
         <Setter Property="TextColor" Value="{DynamicResource LabelTextColour}"/>
     </Style>
 
@@ -79,19 +90,19 @@
     </Style>
 
     <Style x:Key="EmphasisMediumLabelStyle" TargetType="Label" BasedOn="{StaticResource EmphasisLabelStyle}">
-        <Setter Property="FontSize" Value="Medium"/>
+        <Setter Property="FontSize" Value="{StaticResource FontSizeMedium}"/>
     </Style>
 
     <Style x:Key="ValueEmphasisMediumLabelStyle" TargetType="Label" BasedOn="{StaticResource ValueEmphasisLabelStyle}">
-        <Setter Property="FontSize" Value="Medium"/>
+        <Setter Property="FontSize" Value="{StaticResource FontSizeMedium}"/>
     </Style>
 
     <Style x:Key="EmphasisLargeLabelStyle" TargetType="Label" BasedOn="{StaticResource EmphasisLabelStyle}">
-        <Setter Property="FontSize" Value="Large"/>
+        <Setter Property="FontSize" Value="{StaticResource FontSizeLarge}"/>
     </Style>
 
     <Style x:Key="ValueEmphasisLargeLabelStyle" TargetType="Label" BasedOn="{StaticResource ValueEmphasisLabelStyle}">
-        <Setter Property="FontSize" Value="Large"/>
+        <Setter Property="FontSize" Value="{StaticResource FontSizeLarge}"/>
     </Style>
 
     <Style x:Key="MessageLabelStyle" TargetType="Label" BasedOn="{StaticResource EmphasisMediumLabelStyle}">
